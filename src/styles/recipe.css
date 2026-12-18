@@ -1,0 +1,457 @@
+.detail-head,
+.about {
+  display: grid;
+  grid-template-columns: 1.04fr 1fr;
+  min-height: 78svh;
+  background: var(--night);
+  color: var(--milk);
+}
+.detail-photo,
+.about-photo {
+  position: relative;
+}
+.detail-photo img,
+.about-photo img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  object-fit: cover;
+}
+.detail-copy,
+.about > div + div {
+  padding: clamp(48px, 6vw, 126px) var(--edge);
+  align-self: center;
+}
+.crumbs,
+.facts,
+.facts li,
+.actions,
+.save-long,
+.servings,
+.progress,
+.cook-bar,
+.cook-actions {
+  display: flex;
+  align-items: center;
+}
+.crumbs {
+  gap: 16px;
+  margin-bottom: 3vw;
+  color: var(--gold);
+}
+.detail h1,
+.next-dish h2 {
+  font: 700 clamp(2.8rem, 5.25vw, 7.75rem)/1.045 var(--serif);
+  letter-spacing: -0.05em;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.detail-copy p,
+.about p {
+  font-size: clamp(1.05rem, 1.4vw, 1.7rem);
+  max-width: 43ch;
+  margin: 28px 0;
+}
+.facts {
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 18px 0;
+  border-block: 1px solid var(--line);
+  gap: 10px 24px;
+}
+.facts li,
+.save-long {
+  gap: 8px;
+}
+.facts svg,
+.actions svg {
+  width: 21px;
+}
+.actions {
+  flex-wrap: wrap;
+  gap: 14px 26px;
+  margin-top: 32px;
+}
+.actions .cta svg {
+  width: 17px;
+}
+.save-long {
+  height: 48px;
+  font-weight: 600;
+}
+.save-long[aria-pressed='true'],
+.save-long:hover {
+  color: var(--fire);
+}
+.preparation {
+  display: grid;
+  grid-template-columns: 38% 1fr;
+  gap: 9%;
+  padding-block: 7vw 10vw;
+  align-items: start;
+}
+.preparation h2 {
+  font-size: clamp(2rem, 4vw, 6rem);
+  padding-bottom: 32px;
+}
+.servings,
+.progress {
+  gap: 6px;
+  justify-content: space-between;
+  font-size: 1rem;
+}
+.servings {
+  border-top: 1px solid var(--line);
+  padding-block: 12px;
+}
+.servings span {
+  margin-right: auto;
+}
+.servings button {
+  font-size: 1.65rem;
+  border: 1px solid var(--line);
+}
+.servings button:hover:not(:disabled) {
+  background: var(--text);
+  color: var(--bg);
+}
+.servings output {
+  min-width: 2.1rem;
+  text-align: center;
+}
+.groceries,
+.steps ol {
+  list-style: none;
+  padding: 0;
+}
+.groceries li {
+  border-top: 1px solid var(--line);
+}
+.groceries label {
+  cursor: pointer;
+  display: grid;
+  align-items: center;
+  gap: 13px;
+  grid-template-columns: auto 1fr auto;
+  min-height: 60px;
+  padding: 12px 0;
+  font-size: clamp(1rem, 1.2vw, 1.3rem);
+}
+.groceries strong {
+  font-weight: 600;
+  text-align: right;
+}
+.groceries input {
+  cursor: pointer;
+  width: 22px;
+  height: 22px;
+  accent-color: var(--red);
+  margin: 0;
+}
+.groceries input:checked + span {
+  text-decoration: line-through;
+  opacity: 0.62;
+}
+.progress {
+  padding-top: 18px;
+  font-size: 0.925rem;
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+  flex-wrap: wrap;
+}
+.steps li {
+  display: grid;
+  grid-template-columns: min(7vw, 100px) auto;
+  gap: 1.6vw;
+  border-top: 1px solid var(--line);
+  padding-block: 2.5vw;
+}
+.steps li > span {
+  font: 700 clamp(2rem, 3.8vw, 5.5rem)/1 var(--poster);
+  color: var(--rust);
+}
+.steps li small {
+  display: block;
+  color: var(--muted);
+  font: 400 1rem/1.5 var(--body);
+  margin-top: 8px;
+}
+.steps p {
+  font-size: clamp(1.1rem, 1.45vw, 1.65rem);
+}
+.steps li img {
+  margin-block: 20px;
+  aspect-ratio: 1.85;
+  width: 100%;
+  object-fit: cover;
+}
+.steps button {
+  margin-top: 12px;
+  font-size: 0.9rem;
+}
+.tip {
+  border-top: 3px solid var(--rust);
+  padding-top: 32px;
+  margin-top: 40px;
+}
+.tip p {
+  margin-top: 16px;
+  font: italic 500 clamp(1.75rem, 2.4vw, 3rem)/1.24 var(--serif);
+  letter-spacing: -0.03em;
+}
+.next-dish {
+  background: var(--red);
+  color: var(--coal);
+  display: flex;
+  align-items: center;
+  gap: 4vw;
+  padding: 4vw var(--edge);
+}
+.next-dish h2 {
+  font-size: clamp(2rem, 4.2vw, 5.5rem);
+  margin-top: 14px;
+}
+.next-dish img {
+  width: 14vw;
+  aspect-ratio: 1;
+  object-fit: cover;
+  rotate: -7deg;
+  background: var(--coal);
+  transition: rotate 0.6s var(--ease);
+}
+.next-dish:hover img {
+  rotate: 0deg;
+}
+.next-dish svg {
+  margin-left: auto;
+  flex: none;
+  width: 4vw;
+  height: 4vw;
+  stroke-width: 1;
+}
+.cooking {
+  width: 100%;
+  height: 100dvh;
+  max-height: none;
+  background: var(--coal);
+  color: var(--milk);
+  margin: 0;
+}
+.cooking[open] {
+  display: flex;
+  flex-direction: column;
+  animation: appear 0.38s;
+}
+.cook-bar,
+.cook-actions {
+  justify-content: space-between;
+  padding: 18px var(--edge);
+  background: var(--coal);
+  font-size: clamp(1.1rem, 1.55vw, 2rem);
+}
+.cook-bar {
+  gap: 16px;
+}
+.cooking progress {
+  display: block;
+  flex: none;
+  width: 100%;
+  height: 5px;
+  border: none;
+  accent-color: var(--fire);
+}
+.cooking progress::-webkit-progress-bar {
+  background: var(--night);
+}
+.cooking progress::-webkit-progress-value {
+  background: var(--fire);
+}
+.cook-step {
+  width: min(1060px, 88%);
+  margin: auto;
+  padding: 7svh 0;
+}
+.cook-step .folio {
+  color: var(--gold);
+  font-size: clamp(0.94rem, 1.5vw, 1.6rem);
+}
+.cook-step p {
+  margin-block: 4svh;
+  font: 600 clamp(1.56rem, 3.15vw, 3.7rem)/1.24 var(--body);
+  letter-spacing: -0.035em;
+  animation: page-in 0.4s var(--ease);
+}
+.cook-step details {
+  max-width: 590px;
+}
+.cook-step summary {
+  cursor: pointer;
+  padding: 14px 0;
+  font-size: 1.15rem;
+}
+.cook-actions {
+  position: sticky;
+  bottom: 0;
+  border-top: 1px solid var(--line);
+  margin-top: auto;
+  padding-bottom: max(20px, env(safe-area-inset-bottom));
+}
+.cook-actions .cta {
+  font-size: 1.13rem;
+  min-width: 145px;
+}
+.cook-actions > button:first-child {
+  min-height: 48px;
+}
+.not-found {
+  color: var(--milk);
+  background: var(--night);
+  min-height: 70svh;
+  padding: 8vw var(--edge);
+  display: grid;
+  justify-items: start;
+  gap: 40px;
+  align-content: center;
+}
+.about .poster {
+  font-size: clamp(3rem, 6.8vw, 10rem);
+  margin-top: 2rem;
+}
+.about .script {
+  color: var(--fire);
+}
+@media (max-width: 1020px) and (min-width: 768px) {
+  .detail-head,
+  .about {
+    grid-template-columns: 42% 1fr;
+  }
+  .detail h1 {
+    font-size: 5.7vw;
+  }
+  .actions {
+    gap: 10px 18px;
+  }
+  .actions .cta {
+    padding: 0 16px;
+  }
+  .preparation {
+    gap: 6%;
+    grid-template-columns: 41% 1fr;
+  }
+  .groceries label {
+    gap: 9px;
+  }
+  .steps li small {
+    font-size: 0.875rem;
+  }
+}
+@media (max-width: 767px) {
+  .detail-head,
+  .about,
+  .preparation {
+    display: block;
+  }
+  .detail-photo,
+  .about-photo {
+    height: min(78vw, 52svh);
+  }
+  .detail-copy,
+  .about > div + div {
+    padding-block: 32px 48px;
+  }
+  .detail h1 {
+    font-size: clamp(2.35rem, 10vw, 4.3rem);
+  }
+  .crumbs {
+    margin-bottom: 20px;
+    font-size: 0.94rem;
+  }
+  .detail-copy p {
+    margin-block: 20px;
+  }
+  .facts {
+    gap: 9px 16px;
+    font-size: 0.94rem;
+  }
+  .actions {
+    gap: 8px 18px;
+    margin-top: 22px;
+  }
+  .actions .cta {
+    padding-inline: 19px;
+    gap: 8px;
+  }
+  .save-long,
+  .actions .cta {
+    font-size: 0.9rem;
+  }
+  .preparation {
+    padding-block: 48px 80px;
+  }
+  .steps {
+    padding-top: 64px;
+  }
+  .steps li {
+    padding-block: 28px;
+    grid-template-columns: 56px 1fr;
+    gap: 10px;
+  }
+  .preparation h2 {
+    padding-bottom: 26px;
+    font-size: 2.5rem;
+  }
+  .steps li small {
+    font-size: 0.875rem;
+  }
+  .next-dish {
+    padding-block: 32px;
+  }
+  .next-dish h2 {
+    font-size: 1.62rem;
+  }
+  .next-dish img {
+    width: 20vw;
+  }
+  .cook-step {
+    padding-block: 32px;
+  }
+  .cook-step p {
+    font-size: clamp(1.45rem, 6vw, 2.5rem);
+  }
+}
+.groceries input {
+  appearance: none;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+.groceries input:checked {
+  background: var(--fire);
+  border-color: var(--fire);
+}
+.groceries input:checked:after {
+  content: '';
+  width: 11px;
+  height: 7px;
+  border: solid var(--coal);
+  border-width: 0 0 2px 2px;
+  transform: translateY(-1px) rotate(-45deg);
+}
+@media (forced-colors: active) {
+  .groceries input {
+    appearance: auto;
+  }
+}
+@media (min-width: 900px) and (min-height: 840px) {
+  .ingredients {
+    position: sticky;
+    top: 3.5vh;
+  }
+}
+@media (max-width: 767px) {
+  .detail-photo:has(.photo-18) {
+    height: min(98vw, 54svh);
+  }
+}
